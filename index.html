@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Blessed essa family</title>
+        <style>
+            /* Animation styles */
+            #tomjerry-container {
+                position: fixed;
+                top: 20px;
+                left: 50%;
+                transform: translateX(-50%);
+                z-index: 1000;
+                display: flex;
+                align-items: center;
+                background: rgba(255,255,255,0.95);
+                border-radius: 16px;
+                padding: 16px 32px;
+                box-shadow: 0 4px 16px rgba(166, 32, 32, 0.15);
+                animation: fadeInSlide 2s;
+            }
+            #tomjerry-container img {
+                height: 60px;
+                margin: 0 12px;
+            }
+            #tomjerry-message {
+                font-size: 1.3em;
+                font-weight: bold;
+                color: #333;
+                letter-spacing: 1px;
+            }
+            @keyframes fadeInSlide {
+                0% { opacity: 0; transform: translate(-50%, -40px);}
+                100% { opacity: 1; transform: translate(-50%, 0);}
+            }
+            @keyframes fadeOut {
+                to { opacity: 0; }
+            }
+        </style>
+    </head>
+    <body>
+    <!-- Tom and Jerry Animation -->
+    <div id="tomjerry-container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Tom_Tom_and_Jerry.png" alt="Tom" />
+        <span id="tomjerry-message">Welcome! Tom & Jerry say hello to the Blessed Essa Family!</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Jerry_Mouse.png" alt="Jerry" />
+    </div>
+    <script>
+        // Hide animation after 4 seconds
+        setTimeout(function() {
+            var container = document.getElementById('tomjerry-container');
+            container.style.animation = 'fadeOut 1s forwards';
+            setTimeout(function() {
+                container.style.display = 'none';
+            }, 1000);
+        }, 4000);
+    </script>
+
+    <h1>welcome to the family</h1>
+    <h2>Head of the family :</h2>
+    <img src="c:/Users/Pc/OneDrive/Pictures/DSC_1840.JPG" alt="Baba Karen, the head of the family, smiling warmly and seated in a living room with soft lighting and family photos in the background, conveying a welcoming and caring atmosphere" style="max-width: 400px; height: auto; display: block; margin-top: 16px;" />
+    <p>Baba karen is the head of the family,and a spiritual father to many ,he is loving and caring and strongly believes in God </p>
+    <h2>The heart of the family (deputy):</h2>
+    <img src="c:/Users/Pc/OneDrive/Pictures/IMG_20250214_093039 (1) (1).jpg" alt="The heart of the family (deputy)" style="max-width: 400px; height: auto; display: block; margin-top: 16px;" />
+    <p>Famously known as mama karen,loving mother ,a spiritual mother to many .Trust me she handles the family very well </p>
+    <h2>Firstborn(wakili):</h2>
+    <img src="c:/Users/Pc/OneDrive/Pictures/original_4a80ac79-1dbb-4f78-9388-5e17c5338c60_Screenshot_20240113-134815.png" alt="Firstborn daughter (wakili)" style="max-width: 400px; height: auto; display: block; margin-top: 16px;" />
+    <p>Karen chepkemoi mutai,the lawyer,is the firstborn child to this family ,hardworking she is self dviven and always determined in what she does.</p>
+    <h2>Second born(Tech Guru):</h2>
+    <img src="c:/Users/Pc/OneDrive/Pictures/Screenshot_20240113-134833.jpg" alt="Second born (Tech Guru)" style="max-width: 400px; height: auto; display: block; margin-top: 16px;" />
+    <p>Kefa langat,he is a self driven guy and a genious,mostly about cars and tech,if you need a good car you should definately look for him.Despite the fact that he is the second born ,he is taller than wakili!</p>
+    <h2>Lastborn,(He knows himself):</h2>
+    <img src="c:/Users/Pc/OneDrive/Pictures/b.JPG" alt="Lastborn" style="max-width: 400px; height: auto; display: block; margin-top: 16px;" />
+    <p>Titus langat ,lastii,is currently in the university.Claims that he knows how to drive ,which he definately does,but many people doubt him ,even his brother.He is a genious of himself.</p>
+    <br>
+    <h1>And that is the Blessed Essa Family,Thank You!</h1>
+    </body>
+</html>
